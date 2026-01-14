@@ -2,6 +2,11 @@
 
 SecurePass Analyzer is a web-based password security analysis tool designed to evaluate password strength using real-world attack models.
 
+## 🌐 Live Demo
+
+👉 https://securepass-analyzer.onrender.com/
+
+
 ## 🚀 Features
 - Risk scoring (0–100)
 - Entropy estimation
@@ -26,3 +31,8 @@ SecurePass Analyzer is a web-based password security analysis tool designed to e
 ```bash
 pip install -r requirements.txt
 python web/app.py
+
+
+- 🔗 Live App: https://securepass-analyzer.onrender.com/
+- 💻 Source Code: https://github.com/aleiah1skss/securepass-analyzer
+
