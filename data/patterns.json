@@ -1,0 +1,4 @@
+[
+  {"name": "Keyboard walk", "regex": "(qwerty|asdfgh)"},
+  {"name": "Leet speak", "regex": "[@4!]" }
+]

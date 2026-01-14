@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SecurePass Analyzer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🔐 SecurePass Analyzer</h1>
+    <p class="subtitle">Analyze password strength securely. No data is stored.</p>
+
+    <form method="POST">
+        <label for="password">Enter Password</label>
+        <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="••••••••••••"
+            required
+        >
+        <button type="submit">Analyze Password</button>
+    </form>
+
+    {% if report %}
+    <div class="result">
+        <h2>Analysis Result</h2>
+        <pre>{{ report }}</pre>
+    </div>
+    {% endif %}
+
+    <p class="footer">
+        ⚠️ This tool does not store or log passwords.  
+        Built for security awareness and education.
+    </p>
+</div>
+
+</body>
+</html>
