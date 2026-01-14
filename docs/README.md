@@ -27,6 +27,21 @@ SecurePass Analyzer is a web-based password security analysis tool designed to e
 - zxcvbn
 - HTML/CSS
 
+🏢Internal Architecture (Conceptual)
+
+Password Input
+     ↓
+Validation Layer
+     ↓
+Pattern Detection
+     ↓
+Risk Scoring Engine
+     ↓
+Attack Analysis
+     ↓
+Human Explanation Output
+
+
 ## ▶️ Run Locally
 ```bash
 pip install -r requirements.txt
